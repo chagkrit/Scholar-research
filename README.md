@@ -202,8 +202,8 @@ cp rules/agents.md ~/.claude/rules/
 **Step 1: Install the Plugin**
 
 ```bash
-/plugin marketplace add Galaxy-Dawn/claude-scholar
-/plugin install claude-scholar@claude-scholar
+/plugin marketplace add chagkrit/Scholar-research
+/plugin install claude-scholar@scholar-research
 ```
 
 This auto-loads all skills, commands, agents, and hooks. During installation, you can choose the scope: user (all projects) or project (single project).
